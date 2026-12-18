@@ -1,0 +1,41 @@
+config,condition,operation,repeat,attempts,successes,availability_pct,p50_ms,p99_ms,stale_count,stale_pct
+low,Normal,read,,1500,1500,100.0,100.57,187.131,0,0.0
+low,Normal,write,,1500,1500,100.0,103.562,196.538,,
+low,Down,read,,1500,1500,100.0,95.609,176.647,0,0.0
+low,Down,write,,1500,1500,100.0,97.997,196.074,,
+low,Slow,read,,1500,1500,100.0,101.536,141.171,0,0.0
+low,Slow,write,,1500,1500,100.0,90.069,125.557,,
+low,Before recovery,read,,750,750,100.0,95.345,163.021,0,0.0
+low,Before recovery,write,,750,750,100.0,98.297,171.873,,
+low,After recovery,read,,750,750,100.0,95.65,147.431,95,12.667
+low,After recovery,write,,750,750,100.0,99.191,157.439,,
+majority,Normal,read,,1500,1500,100.0,102.531,208.178,0,0.0
+majority,Normal,write,,1500,1500,100.0,105.804,204.282,,
+majority,Down,read,,1500,1500,100.0,80.836,188.274,0,0.0
+majority,Down,write,,1500,1500,100.0,85.773,179.769,,
+majority,Slow,read,,1500,1500,100.0,102.375,157.503,0,0.0
+majority,Slow,write,,1500,1500,100.0,90.831,154.867,,
+majority,Before recovery,read,,750,750,100.0,76.739,187.955,0,0.0
+majority,Before recovery,write,,750,750,100.0,82.312,177.911,,
+majority,After recovery,read,,750,750,100.0,93.892,136.912,0,0.0
+majority,After recovery,write,,750,750,100.0,97.933,133.689,,
+read-optimized,Normal,read,,1500,1500,100.0,92.202,138.563,0,0.0
+read-optimized,Normal,write,,1500,1500,100.0,97.262,173.61,,
+read-optimized,Down,read,,1500,1500,100.0,93.928,153.409,0,0.0
+read-optimized,Down,write,,1500,0,0.0,97.146,165.72,,
+read-optimized,Slow,read,,1500,1500,100.0,22.74,77.755,0,0.0
+read-optimized,Slow,write,,1500,1500,100.0,223.043,256.86,,
+read-optimized,Before recovery,read,,750,750,100.0,90.587,158.015,0,0.0
+read-optimized,Before recovery,write,,750,0,0.0,95.655,180.656,,
+read-optimized,After recovery,read,,750,750,100.0,92.486,144.998,0,0.0
+read-optimized,After recovery,write,,750,750,100.0,95.869,151.751,,
+full,Normal,read,,1500,1500,100.0,71.83,190.913,0,0.0
+full,Normal,write,,1500,1500,100.0,79.514,203.881,,
+full,Down,read,,1500,0,0.0,88.527,211.829,0,
+full,Down,write,,1500,0,0.0,91.114,212.72,,
+full,Slow,read,,1500,1500,100.0,214.28,237.493,0,0.0
+full,Slow,write,,1500,1500,100.0,215.403,235.062,,
+full,Before recovery,read,,750,0,0.0,79.195,223.819,0,
+full,Before recovery,write,,750,0,0.0,75.501,202.044,,
+full,After recovery,read,,750,750,100.0,82.942,193.991,0,0.0
+full,After recovery,write,,750,750,100.0,86.808,199.245,,

@@ -1,0 +1,24 @@
+x-replica: &replica
+  image: quorum-store:local
+  pull_policy: never
+  # command: [uvicorn, "quorum.replica:app", --host, "0.0.0.0", --port, "8000", --no-access-log]
+  command: [uvicorn, "quorum.replica:app", --host, "0.0.0.0", --port, "8000"]
+services:
+  replica1:
+    <<: *replica
+    ports: ["127.0.0.1:8101:8000"]
+  replica2:
+    <<: *replica
+    ports: ["127.0.0.1:8102:8000"]
+  replica3:
+    <<: *replica
+    ports: ["127.0.0.1:8103:8000"]
+  coordinator:
+    image: quorum-store:local
+    build: .
+    # command: [uvicorn, "quorum.coordinator:app", --host, "0.0.0.0", --port, "8000", --no-access-log]
+    command: [uvicorn, "quorum.coordinator:app", --host, "0.0.0.0", --port, "8000"]
+    environment:
+      REPLICAS: http://replica1:8000,http://replica2:8000,http://replica3:8000
+    ports: ["127.0.0.1:8100:8000"]
+    depends_on: [replica1, replica2, replica3]

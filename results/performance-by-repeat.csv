@@ -1,0 +1,121 @@
+config,condition,operation,repeat,attempts,successes,availability_pct,p50_ms,p99_ms,stale_count,stale_pct
+low,Normal,read,1,500,500,100.0,106.469,216.419,0,0.0
+low,Normal,read,2,500,500,100.0,99.177,181.419,0,0.0
+low,Normal,read,3,500,500,100.0,96.973,171.519,0,0.0
+low,Normal,write,1,500,500,100.0,107.86,194.202,,
+low,Normal,write,2,500,500,100.0,103.267,223.035,,
+low,Normal,write,3,500,500,100.0,100.15,173.782,,
+low,Down,read,1,500,500,100.0,103.991,193.243,0,0.0
+low,Down,read,2,500,500,100.0,94.907,164.969,0,0.0
+low,Down,read,3,500,500,100.0,91.883,157.58,0,0.0
+low,Down,write,1,500,500,100.0,105.726,198.421,,
+low,Down,write,2,500,500,100.0,99.561,199.544,,
+low,Down,write,3,500,500,100.0,93.541,174.245,,
+low,Slow,read,1,500,500,100.0,102.907,145.145,0,0.0
+low,Slow,read,2,500,500,100.0,98.8,137.467,0,0.0
+low,Slow,read,3,500,500,100.0,103.33,140.801,0,0.0
+low,Slow,write,1,500,500,100.0,91.328,127.925,,
+low,Slow,write,2,500,500,100.0,86.996,118.997,,
+low,Slow,write,3,500,500,100.0,91.284,124.291,,
+low,Before recovery,read,1,250,250,100.0,96.278,171.569,0,0.0
+low,Before recovery,read,2,250,250,100.0,96.112,159.43,0,0.0
+low,Before recovery,read,3,250,250,100.0,93.677,159.011,0,0.0
+low,Before recovery,write,1,250,250,100.0,98.937,165.659,,
+low,Before recovery,write,2,250,250,100.0,98.863,138.706,,
+low,Before recovery,write,3,250,250,100.0,96.503,181.199,,
+low,After recovery,read,1,250,250,100.0,93.252,159.253,59,23.6
+low,After recovery,read,2,250,250,100.0,96.339,135.124,26,10.4
+low,After recovery,read,3,250,250,100.0,96.608,144.8,10,4.0
+low,After recovery,write,1,250,250,100.0,97.88,186.058,,
+low,After recovery,write,2,250,250,100.0,99.731,136.27,,
+low,After recovery,write,3,250,250,100.0,99.935,150.419,,
+majority,Normal,read,1,500,500,100.0,92.92,176.822,0,0.0
+majority,Normal,read,2,500,500,100.0,111.536,215.612,0,0.0
+majority,Normal,read,3,500,500,100.0,109.301,200.023,0,0.0
+majority,Normal,write,1,500,500,100.0,94.834,204.167,,
+majority,Normal,write,2,500,500,100.0,115.108,199.725,,
+majority,Normal,write,3,500,500,100.0,113.375,218.009,,
+majority,Down,read,1,500,500,100.0,77.128,174.369,0,0.0
+majority,Down,read,2,500,500,100.0,84.882,194.51,0,0.0
+majority,Down,read,3,500,500,100.0,79.802,205.603,0,0.0
+majority,Down,write,1,500,500,100.0,84.231,176.227,,
+majority,Down,write,2,500,500,100.0,89.108,191.078,,
+majority,Down,write,3,500,500,100.0,82.877,175.071,,
+majority,Slow,read,1,500,500,100.0,103.783,232.927,0,0.0
+majority,Slow,read,2,500,500,100.0,102.318,138.762,0,0.0
+majority,Slow,read,3,500,500,100.0,101.421,148.875,0,0.0
+majority,Slow,write,1,500,500,100.0,93.457,202.099,,
+majority,Slow,write,2,500,500,100.0,90.137,131.485,,
+majority,Slow,write,3,500,500,100.0,89.841,130.344,,
+majority,Before recovery,read,1,250,250,100.0,77.491,187.07,0,0.0
+majority,Before recovery,read,2,250,250,100.0,75.774,195.813,0,0.0
+majority,Before recovery,read,3,250,250,100.0,76.236,174.22,0,0.0
+majority,Before recovery,write,1,250,250,100.0,81.955,168.423,,
+majority,Before recovery,write,2,250,250,100.0,82.77,209.402,,
+majority,Before recovery,write,3,250,250,100.0,80.38,177.911,,
+majority,After recovery,read,1,250,250,100.0,94.608,135.961,0,0.0
+majority,After recovery,read,2,250,250,100.0,93.147,147.209,0,0.0
+majority,After recovery,read,3,250,250,100.0,93.992,118.27,0,0.0
+majority,After recovery,write,1,250,250,100.0,96.537,126.814,,
+majority,After recovery,write,2,250,250,100.0,98.036,142.145,,
+majority,After recovery,write,3,250,250,100.0,99.157,133.689,,
+read-optimized,Normal,read,1,500,500,100.0,91.703,136.411,0,0.0
+read-optimized,Normal,read,2,500,500,100.0,93.926,146.639,0,0.0
+read-optimized,Normal,read,3,500,500,100.0,91.12,140.108,0,0.0
+read-optimized,Normal,write,1,500,500,100.0,97.122,176.112,,
+read-optimized,Normal,write,2,500,500,100.0,99.228,170.838,,
+read-optimized,Normal,write,3,500,500,100.0,95.607,169.05,,
+read-optimized,Down,read,1,500,500,100.0,95.114,175.077,0,0.0
+read-optimized,Down,read,2,500,500,100.0,92.864,139.931,0,0.0
+read-optimized,Down,read,3,500,500,100.0,94.34,146.738,0,0.0
+read-optimized,Down,write,1,500,0,0.0,97.793,171.19,,
+read-optimized,Down,write,2,500,0,0.0,96.311,156.538,,
+read-optimized,Down,write,3,500,0,0.0,97.48,156.302,,
+read-optimized,Slow,read,1,500,500,100.0,24.588,73.022,0,0.0
+read-optimized,Slow,read,2,500,500,100.0,22.03,79.236,0,0.0
+read-optimized,Slow,read,3,500,500,100.0,22.642,75.467,0,0.0
+read-optimized,Slow,write,1,500,500,100.0,224.005,256.462,,
+read-optimized,Slow,write,2,500,500,100.0,222.208,260.186,,
+read-optimized,Slow,write,3,500,500,100.0,223.051,254.814,,
+read-optimized,Before recovery,read,1,250,250,100.0,92.655,133.32,0,0.0
+read-optimized,Before recovery,read,2,250,250,100.0,91.042,129.382,0,0.0
+read-optimized,Before recovery,read,3,250,250,100.0,84.911,166.98,0,0.0
+read-optimized,Before recovery,write,1,250,0,0.0,96.276,185.594,,
+read-optimized,Before recovery,write,2,250,0,0.0,96.112,153.268,,
+read-optimized,Before recovery,write,3,250,0,0.0,93.943,184.901,,
+read-optimized,After recovery,read,1,250,250,100.0,92.557,142.161,0,0.0
+read-optimized,After recovery,read,2,250,250,100.0,90.513,149.861,0,0.0
+read-optimized,After recovery,read,3,250,250,100.0,93.78,138.795,0,0.0
+read-optimized,After recovery,write,1,250,250,100.0,95.843,148.189,,
+read-optimized,After recovery,write,2,250,250,100.0,94.857,158.014,,
+read-optimized,After recovery,write,3,250,250,100.0,97.205,139.453,,
+full,Normal,read,1,500,500,100.0,71.662,166.413,0,0.0
+full,Normal,read,2,500,500,100.0,74.427,190.351,0,0.0
+full,Normal,read,3,500,500,100.0,70.235,209.716,0,0.0
+full,Normal,write,1,500,500,100.0,77.407,196.618,,
+full,Normal,write,2,500,500,100.0,83.357,204.102,,
+full,Normal,write,3,500,500,100.0,76.254,197.65,,
+full,Down,read,1,500,0,0.0,91.707,212.124,0,
+full,Down,read,2,500,0,0.0,85.654,236.1,0,
+full,Down,read,3,500,0,0.0,83.93,204.753,0,
+full,Down,write,1,500,0,0.0,94.092,207.766,,
+full,Down,write,2,500,0,0.0,89.416,226.348,,
+full,Down,write,3,500,0,0.0,86.536,210.026,,
+full,Slow,read,1,500,500,100.0,214.252,234.186,0,0.0
+full,Slow,read,2,500,500,100.0,214.18,237.873,0,0.0
+full,Slow,read,3,500,500,100.0,214.402,231.986,0,0.0
+full,Slow,write,1,500,500,100.0,215.674,232.631,,
+full,Slow,write,2,500,500,100.0,215.179,243.144,,
+full,Slow,write,3,500,500,100.0,215.365,227.593,,
+full,Before recovery,read,1,250,0,0.0,84.561,225.489,0,
+full,Before recovery,read,2,250,0,0.0,78.435,216.801,0,
+full,Before recovery,read,3,250,0,0.0,70.157,204.752,0,
+full,Before recovery,write,1,250,0,0.0,85.777,205.077,,
+full,Before recovery,write,2,250,0,0.0,73.697,195.086,,
+full,Before recovery,write,3,250,0,0.0,62.417,224.09,,
+full,After recovery,read,1,250,250,100.0,85.088,142.13,0,0.0
+full,After recovery,read,2,250,250,100.0,85.015,199.215,0,0.0
+full,After recovery,read,3,250,250,100.0,61.688,203.138,0,0.0
+full,After recovery,write,1,250,250,100.0,87.704,144.807,,
+full,After recovery,write,2,250,250,100.0,88.766,214.244,,
+full,After recovery,write,3,250,250,100.0,63.201,199.245,,

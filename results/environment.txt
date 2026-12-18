@@ -1,0 +1,8 @@
+Environment for the laptop measurements
+Run on a local laptop, 2026-12-02 22:53 to 2026-12-02 23:09
+Windows-11-10.0.26200-SP0, 8 logical CPUs, Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+Docker Engine 29.9.3, Docker Compose 5.7.1
+Server containers: Python 3.12.16
+Power: on battery, 83% charged at the start; on battery, 73% charged at the end
+The old-data tests stopped after 573 of 800 trials when the coordinator began returning 503.
+The servers were restarted and the remaining 227 trials were resumed with fresh keys.

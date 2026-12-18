@@ -1,0 +1,12 @@
+{
+  "suite": "consistency",
+  "port": 8100,
+  "requests": 1000,
+  "repeats": 3,
+  "trials": 200,
+  "slow_ms": 200,
+  "lag_ms": 200,
+  "seed": 2026,
+  "python": "3.13.17",
+  "cpu_count": 8
+}
